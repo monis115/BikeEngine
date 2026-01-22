@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeEngine | Engineering Excellence</title>
+    <meta name="description"
+        content="Experience three legendary motorcycles: Ducati Streetfighter V2, BMW S 1000 R, and Kawasaki Z H2. Pure mechanical authority.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor">
+        <span class="cursor-text">VIEW</span>
+    </div>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-text">INITIALIZING SYSTEMS</div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Controls -->
+    <div id="scroll-controls">
+        <button id="scroll-up" aria-label="Scroll Up">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 19V5M5 12l7-7 7 7" />
+            </svg>
+        </button>
+        <div class="separator"></div>
+        <button id="scroll-down" aria-label="Scroll Down">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12l7 7 7-7" />
+            </svg>
+        </button>
+    </div>
+
+    <header>
+        <div class="logo">BIKEENGINE</div>
+        <div class="scroll-indicator">SCROLL TO IGNITE</div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <div class="hero-label">The Collection</div>
+                <h1>Three Machines.<br>Three Philosophies.</h1>
+                <p>Pure mechanical authority.</p>
+            </div>
+            <div class="scroll-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- ==================== DUCATI SECTION ==================== -->
+        <div class="bike-wrapper" id="ducati-wrapper">
+            <section id="ducati" class="bike-section pinned-section">
+                <canvas id="canvas-ducati"></canvas>
+
+                <!-- Big Horizontal Text -->
+                <div class="big-text-container" id="ducati-text">
+                    <span class="big-text">STREETFIGHTER V2</span>
+                    <span class="big-text outline">DESMODROMIC</span>
+                    <span class="big-text">PURE ADRENALINE</span>
+                </div>
+
+                <div class="overlay">
+                    <div class="text-block" data-frame="0">
+                        <div class="brand-tag">Ducati</div>
+                        <h2 class="reveal-text">Streetfighter V2</h2>
+                        <h3 class="reveal-text">The Fight Formula. Redefined.</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="deep-dive" id="ducati-features">
+                <div class="section-intro reveal-up">
+                    <span class="section-tag">Born from Racing DNA</span>
+                    <h2 class="section-title">The essence of the Panigale V2,<br>stripped of compromise.</h2>
+                    <p class="section-desc">The Streetfighter V2 inherits the racing soul of its superbike sibling,
+                        transformed into an aggressive naked fighter that dominates urban canyons and track days alike.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+                    <div class="feature-card large glass reveal-up">
+                        <img src="assets/ducati1.webp" alt="Ducati Streetfighter Side Profile">
+                        <div class="card-content">
+                            <h4>The Fight Formula</h4>
+                            <p>955cc Superquadro twin-cylinder engine delivers explosive power with Ducati's signature
+                                Desmodromic valve timing. Race-bred technology for the street.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card glass reveal-up">
+                        <div class="stat-big"><span class="counter" data-count="153">0</span> <span>HP</span></div>
+                        <p class="stat-desc">@ 10,750 RPM</p>
+                        <p class="stat-detail">Superquadro Twin-Cylinder 955cc</p>
+                    </div>
+                    <div class="feature-card glass reveal-up">
+                        <div class="stat-big"><span class="counter" data-count="101">0</span> <span>Nm</span></div>
+                        <p class="stat-desc">Peak Torque</p>
+                        <p class="stat-detail">@ 9,000 RPM with flat torque curve</p>
+                    </div>
+                    <div class="feature-card wide glass reveal-up">
+                        <img src="assets/frontImageDucati.webp" alt="Ducati Front View">
+                        <div class="card-content">
+                            <h4>Predator's Stance</h4>
+                            <p>High, wide handlebars combined with a dry weight of just 178 kg deliver immediate
+                                confidence. The V-Twin's grunt pulls hard from 3,000 RPM.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="specs-strip reveal-up">
+                    <div class="spec-item">
+                        <span class="spec-value"><span class="counter" data-count="178">0</span> kg</span>
+                        <span class="spec-label">Dry Weight</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value"><span class="counter" data-count="845">0</span> mm</span>
+                        <span class="spec-label">Seat Height</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">Brembo</span>
+                        <span class="spec-label">M4.32 Calipers</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">Öhlins</span>
+                        <span class="spec-label">Smart EC 2.0</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== BMW SECTION ==================== -->
+        <div class="bike-wrapper" id="bmw-wrapper">
+            <section id="bmw" class="bike-section pinned-section">
+                <canvas id="canvas-bmw"></canvas>
+
+                <!-- Big Horizontal Text -->
+                <div class="big-text-container" id="bmw-text">
+                    <span class="big-text">DYNAMIC ROADSTER</span>
+                    <span class="big-text outline">PRECISION</span>
+                    <span class="big-text">GERMAN ENGINEERING</span>
+                </div>
+
+                <div class="overlay">
+                    <div class="text-block" data-frame="0">
+                        <div class="brand-tag">BMW Motorrad</div>
+                        <h2 class="reveal-text">S 1000 R</h2>
+                        <h3 class="reveal-text">Dynamic Roadster. Pure Performance.</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="deep-dive" id="bmw-features">
+                <div class="section-intro reveal-up">
+                    <span class="section-tag">German Precision Engineering</span>
+                    <h2 class="section-title">The soul of the S 1000 RR,<br>refined for the road.</h2>
+                    <p class="section-desc">BMW's Dynamic Roadster strips the legendary superbike to its purest form—an
+                        inline-four symphony that responds to every input with surgical precision.</p>
+                </div>
+
+                <div class="feature-grid reverse">
+                    <div class="feature-card large glass reveal-up">
+                        <img src="assets/bmwS1000R.avif" alt="BMW S 1000 R Dynamic">
+                        <div class="card-content">
+                            <h4>Dynamic Roadster</h4>
+                            <p>The genes of the S 1000 RR, stripped down to essentials. The 999cc inline-four engine
+                                with ShiftCam technology delivers linear power across the entire rev range.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card glass reveal-up">
+                        <div class="stat-big"><span class="counter" data-count="165">0</span> <span>HP</span></div>
+                        <p class="stat-desc">@ 11,000 RPM</p>
+                        <p class="stat-detail">Inline-4 with ShiftCam Technology</p>
+                    </div>
+                    <div class="feature-card glass reveal-up">
+                        <div class="stat-big"><span class="counter" data-count="3.1" data-decimal="true">0</span>
+                            <span>s</span>
+                        </div>
+                        <p class="stat-desc">0-100 km/h</span>
+                        <p class="stat-detail">Launch Control Enabled</p>
+                    </div>
+                    <div class="feature-card wide glass reveal-up">
+                        <div class="card-text-only">
+                            <h4>Intelligent Electronics</h4>
+                            <p>Dynamic Damping Control (DDC), ABS Pro, Dynamic Traction Control, and four riding modes
+                                adapt to your style in milliseconds. M Package available.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="specs-strip reveal-up">
+                    <div class="spec-item">
+                        <span class="spec-value"><span class="counter" data-count="199">0</span> kg</span>
+                        <span class="spec-label">Wet Weight</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value"><span class="counter" data-count="830">0</span> mm</span>
+                        <span class="spec-label">Seat Height</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">6.5" TFT</span>
+                        <span class="spec-label">Full Color Display</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">4 Modes</span>
+                        <span class="spec-label">Rain • Road • Dynamic • Race</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== KAWASAKI SECTION ==================== -->
+        <div class="bike-wrapper" id="kawasaki-wrapper">
+            <section id="kawasaki" class="bike-section pinned-section">
+                <canvas id="canvas-kawasaki"></canvas>
+
+                <!-- Big Horizontal Text -->
+                <div class="big-text-container" id="kawasaki-text">
+                    <span class="big-text">SUPERCHARGED</span>
+                    <span class="big-text outline">SUGOMI</span>
+                    <span class="big-text">PREDATOR</span>
+                </div>
+
+                <div class="overlay">
+                    <div class="text-block" data-frame="0">
+                        <div class="brand-tag">Kawasaki</div>
+                        <h2 class="reveal-text">Z H2</h2>
+                        <h3 class="reveal-text">Supercharged. Sugomi.</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="deep-dive" id="kawasaki-features">
+                <div class="section-intro reveal-up">
+                    <span class="section-tag">Supercharged Supremacy</span>
+                    <h2 class="section-title">998cc of forced induction fury,<br>wrapped in Sugomi design.</h2>
+                    <p class="section-desc">The Z H2 represents Kawasaki's uncompromising vision—a supercharged
+                        hypernaked that redefines what's possible on two wheels. Raw power meets Japanese precision.</p>
+                </div>
+
+                <div class="feature-grid">
+                    <div class="feature-card large glass reveal-up">
+                        <img src="assets/z1100.png" alt="Kawasaki Z H2">
+                        <div class="card-content">
+                            <h4>The Legend Evolved</h4>
+                            <p>Kawasaki's balanced supercharger delivers instant, linear boost without turbo lag. The
+                                same technology that powers the Ninja H2, now in naked form.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card glass reveal-up">
+                        <div class="stat-big"><span class="counter" data-count="200">0</span> <span>HP</span></div>
+                        <p class="stat-desc">@ 11,000 RPM</p>
+                        <p class="stat-detail">Supercharged Inline-4 998cc</p>
+                    </div>
+                    <div class="feature-card glass reveal-up">
+                        <div class="stat-big"><span class="counter" data-count="137">0</span> <span>Nm</span></div>
+                        <p class="stat-desc">Peak Torque</p>
+                        <p class="stat-detail">Massive mid-range surge</p>
+                    </div>
+                    <div class="feature-card wide glass reveal-up">
+                        <div class="card-text-only">
+                            <h4>Sugomi Design Philosophy</h4>
+                            <p>A crouching stance, low head, and upswept tail. The Z H2 embodies Sugomi—an intense aura
+                                of energy before the pounce. It is a predator in its purest form.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="specs-strip reveal-up">
+                    <div class="spec-item">
+                        <span class="spec-value"><span class="counter" data-count="239">0</span> kg</span>
+                        <span class="spec-label">Curb Weight</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value"><span class="counter" data-count="830">0</span> mm</span>
+                        <span class="spec-label">Seat Height</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">KIBS</span>
+                        <span class="spec-label">Kawasaki Intelligent Braking</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">KTRC</span>
+                        <span class="spec-label">9-Mode Traction Control</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== FOOTER ==================== -->
+        <section id="footer">
+            <div class="footer-bg"></div>
+            <div class="footer-content">
+                <span class="footer-tag reveal-up">Ready to Experience Power?</span>
+                <h2 class="reveal-up">Experience The Ride</h2>
+                <a href="#" class="cta-button" data-magnetic>Book a Test Ride</a>
+                <div class="footer-links reveal-up">
+                    <a href="#">Ducati</a>
+                    <a href="#">BMW Motorrad</a>
+                    <a href="#">Kawasaki</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
